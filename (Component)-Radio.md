@@ -21,4 +21,5 @@
 | value | string | - | Y | 此欄位對應的值 |
 | inline | boolean | false | - | true: 水平排列; false: 垂直排列  |
 | checked | boolean | - | Y | 是否被選取 |
+| margin | string | "20px 0 0 0" (若 inline 為 true，預設是 "0 30px 0 0") | - | 讓 margin 可以視排版而被覆寫 |
 | onChange | function | - | Y | 當此欄位「是否被選取的狀態」改變時會觸發 |
