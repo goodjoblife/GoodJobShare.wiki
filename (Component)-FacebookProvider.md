@@ -9,5 +9,5 @@
 ### Properties
 | Property | Type | Default | Required | Description |
 |:---|:---|:---|:---|:---|
-| appId | string |  |  |  |
-| onReady | function | undefined | - | |
+| appId | string | - | Y | Facebook APP ID |
+| onReady | function | undefined | - | 當 FB SDK init 完成後的 callback |
