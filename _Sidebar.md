@@ -5,6 +5,7 @@
   * [Button](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-Button)
   * [Checkbox](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-Checkbox)
   * [Comment](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-Comment)
+  * [FacebookProvider](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-FacebookProvider)
   * [Radio](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-Radio)
   * [Table](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-Table)
   * [ThumbsUp](https://github.com/goodjoblife/GoodJobShare/wiki/(Component)-ThumbsUp)
