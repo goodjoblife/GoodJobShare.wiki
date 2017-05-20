@@ -19,5 +19,6 @@
 | label | string | - | Y | 顯示在 checkbox 後的 text label |
 | value | string | - | Y | 此欄位對應的值 |
 | checked | boolean | - | Y | 是否被選取 |
+| disabled | boolean | - | - | 是否要 disable 元件 |
 | margin | string | "20px 0 0 0" | - | 讓 margin 可以視排版而被覆寫 |
 | onChange | function | - | Y | 當此欄位「是否被選取的狀態」改變時會觸發 |
